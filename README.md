@@ -1,16 +1,13 @@
-## Hi there 👋
+# queensillyex — nice to meet you 👋
 
-<!--
-**queensillyex/queensillyex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring memory safety, systems programming, and high-performance CLI tools. Based in Australia.
 
-Here are some ideas to get you started:
+- 🎯 This year's goal: ship something every month
+- 🤔 Thinking about terminal tools
+- 📝 I keep notes about low-level systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=queensillyex&hide_border=true&theme=synthwave" alt="Commit streak" />
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=queensillyex&layout=compact&langs_count=8&hide_border=true&theme=synthwave" alt="Top languages" />
+
+<img src="https://img.shields.io/badge/Rust-fb923c?style=for-the-badge&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/Git-fb923c?style=for-the-badge&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Linux-fb923c?style=for-the-badge&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/WebAssembly-fb923c?style=for-the-badge&logoColor=white" alt="WebAssembly" />
